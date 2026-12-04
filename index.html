@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090914">
+  <title>KIRIKOU TOP UP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">K</span><span>KIRIKOU <b>TOP UP</b></span></a>
+    <span class="secure">TOP UP CENTER</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">FAST • SIMPLE • SECURE</div>
+      <h1>LEVEL UP<br><span>YOUR GAME.</span></h1>
+      <p>Choisis ton jeu, trouve ton compte et sélectionne ton pack.</p>
+      <div class="hero-tags"><span>⚡ Livraison rapide</span><span>💎 Packs au choix</span></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-head"><div><small>ÉTAPE 01</small><h2>Choisir le jeu</h2></div></div>
+      <div class="game-grid">
+        <button class="game-card active" data-game="freefire" type="button">
+          <span class="game-icon">🔥</span><span><b>FREE FIRE</b><small>Diamonds & offres</small></span><span class="check">✓</span>
+        </button>
+        <button class="game-card" data-game="pubg" type="button">
+          <span class="game-icon">🎯</span><span><b>PUBG MOBILE</b><small>UC & offres</small></span><span class="check">✓</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-head"><div><small>ÉTAPE 02</small><h2>Informations joueur</h2></div></div>
+      <label for="uid">UID / Player ID</label>
+      <div class="uid-row"><input id="uid" type="text" inputmode="numeric" placeholder="Entre ton UID ici"><button id="searchUid" type="button">CHERCHER</button></div>
+      <div id="uidStatus" class="status">Entre ton UID pour rechercher ton nom de joueur (IGN).</div>
+      <div class="ign-box"><span>PLAYER / IGN</span><strong id="ign">En attente de recherche…</strong></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-head"><div><small>ÉTAPE 03</small><h2>Choisir ton pack</h2></div><span id="gameLabel" class="pill">FREE FIRE</span></div>
+      <div id="catalogue"></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-head"><div><small>ÉTAPE 04</small><h2>Paiement & commande</h2></div></div>
+      <div class="summary">
+        <div><span>Pack choisi</span><b id="selectedPack">Aucun pack</b></div>
+        <div><span>Montant total</span><b id="selectedPrice">0 Ar</b></div>
+      </div>
+      <label for="payment">Mode de paiement</label>
+      <select id="payment">
+        <option value="">Choisir un moyen de paiement</option>
+        <option>MVola</option><option>Orange Money</option><option>Airtel Money</option>
+      </select>
+      <label for="payer">Numéro utilisé pour le paiement</label>
+      <input id="payer" type="tel" placeholder="Ex : 034 XX XXX XX">
+      <button class="buy-button" id="buy" type="button">CONTINUER LA COMMANDE <span>→</span></button>
+      <p class="fineprint">Le paiement automatique et la livraison instantanée nécessitent une connexion à une API officielle de paiement et à un fournisseur de top-up. Cette version prépare la commande via WhatsApp, sans prétendre confirmer un paiement.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 KIRIKOU TOP UP • Tous droits réservés</footer>
+  <script src="script.js"></script>
+</body>
+</html>
